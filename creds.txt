@@ -1,2 +1,0 @@
-username=ibr1
-password = rgy
