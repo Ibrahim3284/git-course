@@ -2,3 +2,11 @@ Hello World
 
 submit data to database
 ssh-keygen -o
+
+git init -b main // to create local repo with branch main
+git status
+git add . // add all
+git commit -m "Readme and story" // For commit
+git rm --cached creds.txt // For removing file from staged files
+git remote add origin git@github.com:Ibrahim3284/git-course.git // For connecting remote repository
+git push -u origin main // Pushing changes
